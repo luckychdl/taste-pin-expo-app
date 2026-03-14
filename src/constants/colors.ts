@@ -1,0 +1,26 @@
+export const Colors = {
+  light: {
+    brand_primary: "rgb(59 130 246)",
+    brand_primary_light: "#CDE6F5",
+    brand_gray: "#F3F4F6",
+    brand_sub: "#D8A9FB",
+    text_primary: "#111827",
+    text_secondary: "#6B7280",
+    border_default: "#E5E7EB",
+    bg_base: "#F9FAFB",
+    bg_surface: "#FFFFFF",
+    error: "#EF4444",
+  },
+  dark: {
+    brand_primary: "rgb(59 130 246)",
+    brand_primary_light: "#CDE6F5",
+    brand_gray: "#F3F4F6",
+    brand_sub: "#D8A9FB",
+    text_primary: "#111827",
+    text_secondary: "#6B7280",
+    border_default: "#E5E7EB",
+    bg_base: "#F9FAFB",
+    bg_surface: "#FFFFFF",
+    error: "#EF4444",
+  },
+};
