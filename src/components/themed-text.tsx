@@ -12,6 +12,7 @@ export type ThemedTextProps = TextProps & {
     | "h3"
     | "body1"
     | "body2"
+    | "body3"
     | "button"
     | "caption"
     | "defaultSemiBold";
@@ -92,6 +93,12 @@ const styles = StyleSheet.create({
     lineHeight: 14 * 1.6,
     fontWeight: "500",
     fontFamily: "NanumSquareB",
+  },
+  body3: {
+    fontSize: 13,
+    lineHeight: 13 * 1.6,
+    fontWeight: "400",
+    fontFamily: "NanumSquare",
   },
   button: {
     fontSize: 15,

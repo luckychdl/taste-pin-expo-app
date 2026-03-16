@@ -2,7 +2,7 @@ import { ThemedText } from "@/src/components/themed-text";
 import { Colors } from "@/src/constants/colors";
 import { MapPin } from "lucide-react";
 import { StyleSheet, View } from "react-native";
-import CategoryList from "./category-list";
+import CategoryList from "../../common/ui/category-list";
 export default function HomeHeader() {
   return (
     <View style={styles.container}>
@@ -34,6 +34,7 @@ const styles = StyleSheet.create({
   container: {
     gap: 12,
     padding: 20,
+    backgroundColor: Colors.light.bg_surface,
     borderBottomWidth: 1,
     borderBottomColor: Colors.light.border_default,
   },
